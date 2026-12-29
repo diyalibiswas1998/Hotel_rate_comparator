@@ -1,3 +1,4 @@
+
 import { useRef, useState, type FormEvent } from 'react';
 
 interface BestRate {
@@ -12,7 +13,7 @@ interface SearchResponse {
   message?: string;
   error?: string;
 }
-
+const API_BASE = import.meta.env.VITE_API_URL || '';
 export default function App() {
   const [city, setCity] = useState('');
   const [checkIn, setCheckIn] = useState('');
@@ -32,7 +33,7 @@ export default function App() {
     abortRef.current = controller;
 
     try {
-      const response = await fetch('/api/search-hotels', {
+      const response = await fetch(`${API_BASE}/api/search-hotels`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ city, checkIn, checkOut }),

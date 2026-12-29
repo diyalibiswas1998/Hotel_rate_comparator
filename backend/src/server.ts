@@ -4,7 +4,7 @@ import mockSuppliersRouter from './suppliers/mockSuppliers';
 import searchHotelsRouter from './routes/searchHotels';
 
 const app = express();
-const PORT = 3001;
+const PORT = Number(process.env.PORT) || 3001;
 
 app.use(cors());
 app.use(express.json());

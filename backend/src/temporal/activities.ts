@@ -1,8 +1,8 @@
 import axios from 'axios';
 import { Context } from '@temporalio/activity';
 import { HotelItem, SearchRequest } from '../types';
-
-const BASE_URL = process.env.SUPPLIER_BASE_URL || 'http://localhost:3001';
+const PORT = process.env.PORT || '3001';
+const BASE_URL = process.env.SUPPLIER_BASE_URL || `http://localhost:${PORT}`;
 
 export async function fetchSupplierA(input: SearchRequest): Promise<HotelItem[]> {
   const signal = Context.current().cancellationSignal;
