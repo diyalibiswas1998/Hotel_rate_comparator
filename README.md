@@ -2,6 +2,13 @@
 
 A full-stack TypeScript application where users search for the cheapest hotel rate across two mock suppliers in parallel, orchestrated reliably using **Temporal.io**.
 
+## Live Demo
+
+- **Frontend (UI):** https://hotel-rate-comparator-frontend.onrender.com
+- **Backend Health Check:** https://hotel-rate-comparator-vkt9.onrender.com/health
+
+> **Note:** Hosted on Render's Free tier—the first search after 15 minutes of inactivity may take ~30–60 seconds to wake up, after which searches run normally.
+
 ## Tech Stack
 - **Frontend:** React + TypeScript + Vite
 - **Backend:** Node.js + Express + TypeScript + Temporal SDK
