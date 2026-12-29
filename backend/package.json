@@ -4,8 +4,11 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+    "dev:server": "ts-node src/server.ts",
+    "dev:worker": "ts-node src/temporal/worker.ts",
+    "build": "tsc",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
+  },,
   "keywords": [],
   "author": "",
   "license": "ISC",
